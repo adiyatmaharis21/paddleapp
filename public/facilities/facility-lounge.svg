@@ -1,0 +1,9 @@
+﻿<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>Lounge & Open Space</title>
+  <desc>Lounge ber-AC dengan sofa modular</desc>
+  <rect width="480" height="320" rx="28" fill="#F4F7F2" />
+  <rect x="40" y="40" width="400" height="240" rx="22" fill="#E8EFE7" stroke="#DDE0D9" stroke-width="3" />
+  <rect x="80" y="110" width="320" height="100" rx="18" fill="#5E8C52" opacity="0.35" />
+  <rect x="110" y="140" width="260" height="60" rx="14" fill="#A1B986" opacity="0.8" />
+  <text x="240" y="260" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="18" fill="#2F4234">Lounge & Open Space</text>
+</svg>

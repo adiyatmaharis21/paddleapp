@@ -1,0 +1,22 @@
+﻿<svg width="720" height="460" viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>Ilustrasi Lapangan Paddle</title>
+  <desc>Visual sederhana lapangan paddle modern dengan dinding kaca dan garis servis.</desc>
+  <defs>
+    <linearGradient id="court" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#5E8C52" />
+      <stop offset="100%" stop-color="#A1B986" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="460" fill="#F4F9EF" rx="32" />
+  <rect x="60" y="50" width="600" height="360" rx="28" fill="url(#court)" stroke="#DDECD0" stroke-width="4" />
+  <rect x="90" y="80" width="540" height="300" rx="16" fill="#F8FCEF" fill-opacity="0.3" stroke="#F8FCEF" stroke-width="2" />
+  <line x1="360" y1="80" x2="360" y2="380" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 10" stroke-linecap="round" />
+  <line x1="90" y1="230" x2="630" y2="230" stroke="#FFFFFF" stroke-width="3" />
+  <line x1="90" y1="150" x2="150" y2="150" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <line x1="90" y1="310" x2="150" y2="310" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <line x1="630" y1="150" x2="570" y2="150" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <line x1="630" y1="310" x2="570" y2="310" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <rect x="110" y="100" width="80" height="260" fill="#FFFFFF" fill-opacity="0.08" />
+  <rect x="530" y="100" width="80" height="260" fill="#FFFFFF" fill-opacity="0.08" />
+  <text x="360" y="430" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="20" fill="#2F422E">Lapangan Paddle Cerah</text>
+</svg>
